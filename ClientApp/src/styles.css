@@ -1,0 +1,74 @@
+:root {
+    font-family: "Segoe UI", sans-serif;
+    color: #1d2433;
+    background: linear-gradient(135deg, #f4efe6, #d9e7ff);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+.page-shell {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 24px 0;
+    background:
+        radial-gradient(circle at top left, rgba(255, 255, 255, 0.55), transparent 30%),
+        linear-gradient(135deg, #f4efe6, #d9e7ff);
+}
+
+.app-shell {
+    padding: 32px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(29, 36, 51, 0.12);
+    box-shadow: 0 20px 48px rgba(29, 36, 51, 0.16);
+    backdrop-filter: blur(10px);
+}
+
+.eyebrow.MuiTypography-root {
+    color: #1f6feb;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.title.MuiTypography-root {
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    line-height: 0.95;
+    margin-top: 4px;
+}
+
+.subtitle.MuiTypography-root {
+    margin-top: 16px;
+    max-width: 52ch;
+    color: #5f6a7d;
+}
+
+.task-card {
+    padding: 18px 20px;
+    border-radius: 20px;
+    background: #edf4ff;
+    border: 1px solid rgba(31, 111, 235, 0.12);
+}
+
+.task-text.MuiTypography-root {
+    font-weight: 500;
+}
+
+.task-text.is-done.MuiTypography-root {
+    color: #7b8696;
+    text-decoration: line-through;
+}
+
+@media (max-width: 600px) {
+    .app-shell {
+        padding: 22px;
+        border-radius: 22px;
+    }
+}
